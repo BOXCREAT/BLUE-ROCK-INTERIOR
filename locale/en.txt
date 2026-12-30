@@ -1,0 +1,23 @@
+#: locale=en
+
+## Tour
+
+### Description
+
+### Title
+tour.name = BLUE ROCK INTERIOR 
+
+## Media
+
+### Title
+panorama_CC60B5BF_C6FB_9E56_41C1_1998771C10A3.label = ceo office 02
+panorama_CCA50A47_C6FB_EA36_41CE_B3966F6340C6.label = ceo office
+panorama_CCA60EC5_C6FB_EA35_41DB_4836F22DFE3C.label = corridor
+panorama_CCA62000_C6FB_962B_41E3_9D74E798C4E0.label = reception 2
+panorama_CCA638C4_C6FB_962B_41D3_A1655707413B.label = sales 02
+panorama_CCA64279_C6FB_FADA_41DF_77AD1DA0AB58.label = entry
+panorama_CCA6663F_C6FB_FA56_41D2_1A8D91CA5429.label = finance
+panorama_CCA7BB3C_C6FB_EA5B_41D5_E5BC8656911D.label = reception 0
+panorama_CCA7D1BA_C6FB_B65E_41E0_D1BEA97820A2.label = waiting
+panorama_CCA7D481_C6FB_9E2A_41D3_F0FA172B77FE.label = reception
+panorama_CCA7FC9D_C6FB_AE5A_4172_B6A60A31105C.label = sales
